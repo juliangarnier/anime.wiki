@@ -1002,3 +1002,12 @@ defaults.onRender = () => {};
 defaults.onLoop = () => {};
 defaults.onComplete = () => {};
 ```
+
+## [Get Anime.js V4](https://github.com/sponsors/juliangarnier).
+
+<p align="center">
+  <picture align="center">
+    <source media="(prefers-color-scheme: dark)" srcset="https://julian.gr/anime/animejs-v4-logo-animation-dark.gif">
+    <img align="center" alt="Anime.js V4 logo animation" src="https://julian.gr/anime/animejs-v4-logo-animation.gif" width="640">
+  </picture>
+</p>
