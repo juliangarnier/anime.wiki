@@ -31,9 +31,7 @@ More than 300 tests have been written to minimize the introduction of bugs and t
 ### GUI
 
 <p align="center">
-  <picture align="center">
-    <img align="center" alt="Anime.js V4 GUI" src="https://julian.gr/anime/animejs-v4-gui.gif">
-  </picture>
+  <img align="center" alt="Anime.js V4 GUI" src="https://julian.gr/anime/animejs-v4-gui.gif">
 </p>
 
 A GUI interface to inspect and speed-up your animation workflow.
