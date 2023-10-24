@@ -1,5 +1,3 @@
-# What's new in Anime.js V4
-
 Anime.js V4 is currently available for **[GitHub Sponsors only](https://github.com/sponsors/juliangarnier)**.
 
 <p align="center">
