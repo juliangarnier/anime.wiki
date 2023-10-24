@@ -11,6 +11,8 @@ Anime.js V4 is currently available for **[GitHub Sponsors only](https://github.c
   </a>
 </p>
 
+## Legend
+
 * 🟢 *New feature*
 * 🟠 *Breaking change*
 
