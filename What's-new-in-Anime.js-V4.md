@@ -2,7 +2,6 @@
 
 Anime.js V4 is currently available for **[GitHub Sponsors only](https://github.com/sponsors/juliangarnier)**.
 
-**Legend**
 * 🟢 *New feature*
 * 🟠 *Breaking change*
 
@@ -30,7 +29,7 @@ The library now comes with built-in types, thanks to internal use of JSDoc type 
 
 More than 300 tests have been written to minimize the introduction of bugs and to make the development of new features easier.
 
-### GUI
+## 🟢 GUI
 
 <p align="center">
   <img align="center" alt="Anime.js V4 GUI" src="https://julian.gr/anime/animejs-v4-gui.gif">
