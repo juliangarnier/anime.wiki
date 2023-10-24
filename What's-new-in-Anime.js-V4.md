@@ -33,7 +33,9 @@ More than 300 tests have been written to minimize the introduction of bugs and t
 ### GUI
 
 <p align="center">
-  <img align="center" alt="Anime.js V4 GUI" src="https://julian.gr/anime/animejs-v4-gui.gif">
+  <picture align="center">
+    <img align="center" alt="Anime.js V4 GUI" src="https://julian.gr/anime/animejs-v4-gui.gif">
+  </picture>
 </p>
 
 A GUI interface to inspect and speed-up your animation workflow.
@@ -976,7 +978,7 @@ Returns `self`.
 Resumes the built-in main loop and adjusts the current times of all paused animations accordingly. Has no effect if `engine.useDefaultMainLoop` is set to `true`.
 Returns `self`.
 
-## Custom Global Defaults
+## 🟢 Custom Global Defaults
 
 You can now modify Anime.js default parameters by overriding the properties of the `defaults` object.
 
