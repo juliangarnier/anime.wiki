@@ -240,7 +240,7 @@ The `ease` parameter no longer accepts function-based values, allowing you to pa
 + ease: myCustomEasing,
 ```
 
-##### 🟠 Spring
+##### 🟠 spring
 
 `'spring'` has been removed from the core and needs to be imported separately.
 V4 fixes some duration calculation issues related to spring animation as well.
@@ -725,7 +725,7 @@ The new `utils` module combines all V3 utility functions, exposes several intern
 import { utils } from 'animejs';
 ```
 
-### utils.get()
+### 🟠 utils.get()
 
 This replaces the V3 `anime.get()` function.
 
@@ -760,7 +760,7 @@ Passing `false` as the third parameter returns the value as a `Number`.
 const widthNumber = utils.get('#target', 'width', false); // 80
 ```
 
-### utils.set()
+### 🟠 utils.set()
 
 This is the new version of the V3 `anime.set()`.
 
@@ -773,7 +773,7 @@ utils.set('#set .demo .square', {
 });
 ```
 
-### utils.remove()
+### 🟠 utils.remove()
 
 This replaces the V3 `anime.remove()` and lets you specify which Animation or Timeline to remove the target from.
 
@@ -798,7 +798,7 @@ In V4, animations no longer automatically return promises. Use `utils.promisify(
 + utils.promisify(animate(target, { prop: x })).then(doSomething);
 ```
 
-### utils.random()
+### 🟠 utils.random()
 
 This function now allows you to specify the number of decimals for the returned value.
 
