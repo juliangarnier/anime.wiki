@@ -729,7 +729,7 @@ import { utils } from 'animejs';
 
 This replaces the V3 `anime.get()` function.
 
-##### utils.get(target)
+##### 🟢 utils.get(target)
 
 Returns an array of targets from an `Object` / `String` / `DOMNode` / `NodeList`.
 
@@ -738,7 +738,7 @@ const $target = utils.get('#target'); // [$el];
 const $targets = utils.get('.target'); // [$el, $el, $el, $el, $el];
 ```
 
-##### utils.get(target, property)
+##### 🟠 utils.get(target, property)
 
 Passing both `target` and `property` returns the current property value of the specified target.
 
@@ -746,7 +746,7 @@ Passing both `target` and `property` returns the current property value of the s
 const width = utils.get('#target', 'width'); // '80px'
 ```
 
-##### utils.get(target, property, unit)
+##### 🟠 utils.get(target, property, unit)
 
 Specifying a unit as the third parameter returns the property value in that unit.
 
