@@ -1,3 +1,5 @@
+# What's new in Anime.js V4
+
 Anime.js V4 is currently available for **[GitHub Sponsors only](https://github.com/sponsors/juliangarnier)**.
 
 **Legend**
@@ -36,7 +38,7 @@ More than 300 tests have been written to minimize the introduction of bugs and t
 
 A GUI interface to inspect and speed-up your animation workflow.
 
-## API Modularization 🟠
+## 🟠 API Modularization
 
 Every anime.js feature is now available as an ES Module.
 This makes tree shaking more effective—you only have to include the parts of the library you actually use.
@@ -61,7 +63,7 @@ import {
 
 ## Animation
 
-### Basic Animation 🟠
+### 🟠 Basic Animation
 
 Here's a snapshot of the principal API changes for creating animations:
 
@@ -92,7 +94,7 @@ const animation = animate('div', {
 });
 ```
 
-### `targets` 🟠
+### 🟠 `targets`
 
 The `targets` parameter has been replaced with a designated function parameter: `animate(targets, parameters)`.
 
@@ -110,7 +112,7 @@ const animation = animate('div', { translateX: 100 });
 
 ## Properties
 
-### CSS Variables 🟢
+### 🟢 CSS Variables
 
 You can now animate CSS variables asigned to a target just like any other property:
 
@@ -121,7 +123,7 @@ animate('#target', { '--radius': '20px' });
 
 ## Values
 
-### To 🟠
+### 🟠 To
 
 The `value` property of the old object syntax has been renamed to `to`:
 
@@ -177,7 +179,7 @@ animate('p', {
 });
 ```
 
-### From 🟢
+### 🟢 From
 
 Animate *from* a specific value.
 For example, "animate the paragraph opacity starting from 0":
@@ -208,19 +210,19 @@ animate(targets, {
 });
 ```
 
-### Colors 🟢
+### 🟢 Colors
 
 Added support for hex colors with an alpha channel, e.g., `'#F443'` or `'#FF444433'`.
 
 ## Animation Parameters
 
-### `duration` 🟠
+### 🟠 `duration`
 
 Duration is now clamped between `1e-12` and `1e12` ms.
 Setting the duration to `0` results in a `1e-12` ms animation, and setting it to `Infinity` results in a `1e12` ms animation (approximately 32 years).
 This solves many edge cases and ensures the `.progress` property always returns a valid number instead of `NaN` for `0` ms duration or always `0` for infinite duration.
 
-### `ease` 🟠
+### 🟠 `ease`
 
 
 The `easing` parameter is now `ease`.
@@ -238,7 +240,7 @@ The `ease` parameter no longer accepts function-based values, allowing you to pa
 + ease: myCustomEasing,
 ```
 
-##### Spring 🟠
+##### 🟠 Spring
 
 `'spring'` has been removed from the core and needs to be imported separately.
 V4 fixes some duration calculation issues related to spring animation as well.
@@ -253,7 +255,7 @@ animate(target, {
 })
 ```
 
-##### in, out, inOut, outIn 🟢
+##### 🟢 in, out, inOut, outIn
 
 New `'in'`, `'out'`, `'inOut'`, `'outIn'` eases with an optional *power* parameter (`'in(1.5)'`).
 When called without a parameter, they're equivalent to the standard CSS eases like `'ease-in'`, `'ease-out'`, `'ease-in-out'`.
@@ -266,13 +268,13 @@ outQuart = out(4)
 outQuint = out(5)
 ```
 
-##### `'linear()'` 🟢
+##### 🟢 `'linear()'`
 
 The `'linear'` ease now accepts a series of values similar to [MDN's linear ease function](https://developer.mozilla.org/en-US/docs/Web/CSS/ease-function#linear_ease_function).
 `'linear(0, 0.25, 75%, 1)'`
 Note that `'linear'` without options behaves the same as in V3 (no easing).
 
-### `composition` 🟢
+### 🟢 `composition`
 
 In V3, animations could overlap, leading to unexpected results when sharing the same targets and properties.
 In V4, running animations are *cut* where the new one starts to avoid overlaps. This behavior can be configured using the new `composition` parameter.
@@ -283,7 +285,7 @@ In V4, running animations are *cut* where the new one starts to avoid overlaps. 
 
 The engine will switch to `composition: 'none'` when an animation with +1K targets is created for better performances.
 
-### `round` -> `modifier` 🟠
+### 🟠 `round` -> `modifier`
 
 The `round` parameter has been replaced with a more flexible `modifier` parameter. This allows you to define custom functions that modify an animation's numerical value just before rendering.
 
@@ -303,7 +305,7 @@ animate(target, {
 
 ## Playback parameters
 
-### `direction` 🟠
+### 🟠 `direction`
 
 The `direction` parameter has been replaced with `alternate` and `reversed` parameters.
 In V3, you couldn't combine `'reverse'` and `'alternate'`.
@@ -328,23 +330,23 @@ const animation = animate('div', {
 });
 ```
 
-### New `loop` behavior 🟠
+### 🟠 New `loop` behavior
 
 In V3, the `loop` parameter defined the number of iterations with a default of `1`. In V4, it defines how many times the `Timer`, `Animation`, or `Timeline` loops, with a default of `0`.
 
-### `beginDelay` 🟢
+### 🟢 `beginDelay`
 
 The new `beginDelay` parameter lets you set the delay time in milliseconds before a `Timer`, `Animation`, or `Timeline` starts. It differs from the `delay` parameters
 
-### `frameRate` 🟢
+### 🟢 `frameRate`
 
 The `frameRate` parameter sets the number of frames per second (fps) for a Timer, Animation, or Timeline.
 
-### `playbackRate` 🟢
+### 🟢 `playbackRate`
 
 Use the `playbackRate` parameter to control the speed of a Timer, Animation, or Timeline, either speeding up or slowing down as needed.
 
-## Callbacks 🟠
+## 🟠 Callbacks
 
 Callbacks have been simplified and are now prefixed with `on` for better readability.
 
@@ -367,16 +369,16 @@ animate('targets', {
 });
 ```
 
-### `onRender()` 🟢
+### 🟢 `onRender()`
 
 The `onRender()` callback replaces `change()`, `changeBegin()`, and `changeComplete()`.
 It's called every time an `Animation` or `Timeline` renders something on screen.
 
-### `onLoop()` 🟢
+### 🟢 `onLoop()`
 
 The new callback `onLoop()` replaces `loopBegin()` and `loopComplete()`.
 
-### Changes to `onUpdate()` 🟠
+### 🟠 Changes to `onUpdate()`
 
 The `onUpdate()` callback is now influenced by the `frameRate` parameter.
 
@@ -392,15 +394,15 @@ animate(target, {
 
 V4 introduces two new control methods: `.cancel()` and `.revert()`.
 
-### `.cancel()` 🟢
+### 🟢 `.cancel()`
 
 Completely cancels an animation and frees up memory.
 
-### `.revert()` 🟢
+### 🟢 `.revert()`
 
 Cancels an animation and reverts all changes made by it, even removing inline styles.
 
-## Timers 🟢
+## 🟢 Timers
 
 In V3, you could create animations without targets and use them as timers:
 
@@ -448,7 +450,7 @@ mainLoop.play(); // Play the timer
 
 On top of a lot of bug fixes and performances improvement, Timelines have received a ton of new features.
 
-### Default Child Parameters 🟠
+### 🟠 Default Child Parameters
 
 Default parameters for child animations are now defined separatly into a dedicated `defaults` object.
 This allow you to defines defaults children playback parameters while also configurating the playback of the timeline.
@@ -477,7 +479,7 @@ const tl = createTimeline({
 });
 ```
 
-### Child Playback Parameters 🟢
+### 🟢 Child Playback Parameters
 
 The `loop`, `alternate`, and `reversed` options now work for child animations and can be combined with the timeline parameters. In the example below, `'#target'` will alternate its `translateX` value between 0 and 100 six times (3 x 2 loops).
 
@@ -495,7 +497,7 @@ tl.add('#target', {
 });
 ```
 
-### Add Timers 🟢
+### 🟢 Add Timers
 
 You can add timers to your timeline by omitting the target parameter in the `.add()` method.
 
@@ -508,7 +510,7 @@ tl.add({ duration: 500, onComplete: () => {} })
   .add({ duration: 100, onUpdate: () => {} }, '-=200')
 ```
 
-### Add Labels 🟢
+### 🟢 Add Labels
 
 Labels can now be added to your timeline to define time positions. Just pass a string label and time position to the `.add()` function.
 
@@ -525,7 +527,7 @@ tl.add('LABEL NAME 01', 100)
   .add('#target', { rotate: 50 }, 'LABEL NAME 03')
 ```
 
-### Add Functions 🟢
+### 🟢 Add Functions
 
 You can add function to your timeline by simply passing a function as only argument to the `.add()` method.
 
@@ -538,7 +540,7 @@ tl.add({ duration: 500 })
   .add(() => { /* Do something */ }, '-=200')
 ```
 
-### More Time Position Options 🟢
+### 🟢 More Time Position Options
 
 V4 introduces new ways to specify the time position of timeline children:
 
@@ -564,7 +566,7 @@ tl.add('#target', { translateX: 100, duration: 800 })
   .add('#target', { rotate: 50 }, 'LABEL NAME 03')
 ```
 
-### Set Values in Timeline 🟢
+### 🟢 Set Values in Timeline
 
 V4 also exposes the `.set()` utility method directly within timelines.
 
@@ -577,7 +579,7 @@ tl.add('#target', { translateX: 100 })
   .set('#target', { translateX: 0 }) // Instantly sets the translateX value to 0
 ```
 
-### Stagger Child Position 🟢
+### 🟢 Stagger Child Position
 
 Easily stagger multi-target animations within a timeline.
 
@@ -600,7 +602,7 @@ const tl = createTimeline();
 
 ## Stagger
 
-### Units in staggered values 🟢
+### 🟢 Units in staggered values
 
 The stagger value now accepts units.
 
@@ -612,7 +614,7 @@ animate('.elements', { translateX: stagger('1rem') });
 // 0rem, 1rem, 2rem, 3rem, 4rem
 ```
 
-### `direction` -> `reversed` 🟠
+### 🟠 `direction` -> `reversed`
 
 The stagger `direction` parameter has been renamed to `reversed` to better align with the new playback API.
 
@@ -632,7 +634,7 @@ In V4, all SVG utility functions are exposed by the `svg` module.
 import { svg } from 'animejs';
 ```
 
-### `svg.morphTo()` 🟢
+### 🟢 `svg.morphTo()`
 
 This method enables morphing between two shapes, even if they have a different number of points.
 
@@ -662,7 +664,7 @@ import { animate, svg } from 'animejs';
 animate('#shape1', { points: svg.morphTo('#shape2') });
 ```
 
-### `svg.drawLine()` 🟠
+### 🟠 `svg.drawLine()`
 
 This replaces `anime.setDashoffset` from V3 and adds the ability to define the direction of the line drawing animation.
 
@@ -682,7 +684,7 @@ animate('path', {
 });
 ```
 
-### `svg.createMotionPath()` 🟠
+### 🟠 `svg.createMotionPath()`
 
 This replaces `anime.path` from V3.
 
@@ -779,7 +781,7 @@ This replaces the V3 `anime.remove()` and lets you specify which Animation or Ti
 utils.remove(targets, Animation | Timeline);
 ```
 
-### utils.cleanInlineStyles() 🟢
+### 🟢 utils.cleanInlineStyles()
 
 Removes all inline styles added by an Animation or Timeline.
 
@@ -787,7 +789,7 @@ Removes all inline styles added by an Animation or Timeline.
 utils.cleanInlineStyles(Animation | Timeline);
 ```
 
-### utils.promisify() 🟠
+### 🟠 utils.promisify()
 
 In V4, animations no longer automatically return promises. Use `utils.promisify()` to enable this.
 
@@ -805,7 +807,7 @@ utils.random(0, 100); // 45
 utils.random(0, 100, 2); // 45.39
 ```
 
-### utils.randomPick() 🟢
+### 🟢 utils.randomPick()
 
 Picks a random item from an `Array`, `NodeList`, or `String`.
 
@@ -813,7 +815,7 @@ Picks a random item from an `Array`, `NodeList`, or `String`.
 utils.randomPick(Array | NodeList | String);
 ```
 
-### utils.round() 🟠
+### 🟠 utils.round()
 
 Replaces the V3 `round` animation parameter.
 The `decimalLength` parameter now accept the number of decimals and is mandatory.
@@ -822,7 +824,7 @@ The `decimalLength` parameter now accept the number of decimals and is mandatory
 utils.round(value, decimalLength);
 ```
 
-### utils.clamp() 🟢
+### 🟢 utils.clamp()
 
 Clamps a `Number` between specified *min* and *max* values.
 
@@ -830,7 +832,7 @@ Clamps a `Number` between specified *min* and *max* values.
 utils.clamp(value, min, max);
 ```
 
-### utils.snap() 🟢
+### 🟢 utils.snap()
 
 Snaps a `Number` to the nearest specified increment.
 
@@ -838,7 +840,7 @@ Snaps a `Number` to the nearest specified increment.
 utils.snap(value, increment);
 ```
 
-### utils.wrap() 🟢
+### 🟢 utils.wrap()
 
 Wraps a `Number` between a defined *min* and *max* range.
 
@@ -846,7 +848,7 @@ Wraps a `Number` between a defined *min* and *max* range.
 utils.wrap(value, min, max);
 ```
 
-### utils.mapRange() 🟢
+### 🟢 utils.mapRange()
 
 Maps a `Number` from one range to another.
 
@@ -854,7 +856,7 @@ Maps a `Number` from one range to another.
 utils.map(value, fromLow, fromHigh, toLow, toHigh);
 ```
 
-### utils.interpolate() 🟢
+### 🟢 utils.interpolate()
 
 Interpolates between two numbers based on given progress.
 
@@ -862,7 +864,7 @@ Interpolates between two numbers based on given progress.
 utils.interpolate(start, end, progress);
 ```
 
-### utils.roundPad() 🟢
+### 🟢 utils.roundPad()
 
 Rounds a value to a specified decimal length and pads with zeros if needed.
 
@@ -870,7 +872,7 @@ Rounds a value to a specified decimal length and pads with zeros if needed.
 utils.roundPad(value, decimalLength);
 ```
 
-### utils.padStart() 🟢
+### 🟢 utils.padStart()
 
 Pads a `Number` from the start with a string until it reaches a given length.
 
@@ -878,7 +880,7 @@ Pads a `Number` from the start with a string until it reaches a given length.
 utils.padStart(value, totalLength, padString);
 ```
 
-### utils.padEnd() 🟢
+### 🟢 utils.padEnd()
 
 Pads a `Number` from the end until it reaches a given length.
 
@@ -886,7 +888,7 @@ Pads a `Number` from the end until it reaches a given length.
 utils.padEnd(value, totalLength, padString);
 ```
 
-### utils.lerp() 🟢
+### 🟢 utils.lerp()
 
 Performs linear interpolation based on a parameter.
 
@@ -894,7 +896,7 @@ Performs linear interpolation based on a parameter.
 utils.lerp(start, end, amount);
 ```
 
-### Chaining utility functions 🟢
+### 🟢 Chaining utility functions
 
 Chain multiple transformations from the `utils` object. Each function in the chain processes the output from the previous function as its primary input.
 
@@ -918,7 +920,7 @@ padStart
 padEnd
 ```
 
-## `engine` 🟢
+## 🟢 `engine`
 
 ```javascript
 import { engine } from 'animejs';
