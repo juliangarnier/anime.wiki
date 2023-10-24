@@ -2,6 +2,15 @@
 
 Anime.js V4 is currently available for **[GitHub Sponsors only](https://github.com/sponsors/juliangarnier)**.
 
+<p align="center">
+  <a href="https://github.com/sponsors/juliangarnier">
+    <picture align="center">
+      <source media="(prefers-color-scheme: dark)" srcset="https://julian.gr/anime/animejs-v4-logo-animation-dark.gif">
+      <img align="center" alt="Anime.js V4 logo animation" src="https://julian.gr/anime/animejs-v4-logo-animation.gif" width="640">
+    </picture>
+  </a>
+</p>
+
 * 🟢 *New feature*
 * 🟠 *Breaking change*
 
