@@ -889,7 +889,7 @@ utils.padEnd(value, totalLength, padString);
 
 ### 🟢 utils.lerp()
 
-Performs linear interpolation based on a parameter.
+Performs linear interpolation between two values.
 
 ```javascript
 utils.lerp(start, end, amount);
