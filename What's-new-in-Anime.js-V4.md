@@ -31,13 +31,13 @@ More than 300 tests have been written to minimize the introduction of bugs and t
 
 ## 🟢 GUI
 
+A GUI interface to inspect and speed-up your animation workflow.
+
 <p align="center">
   <img align="center" alt="Anime.js V4 GUI" src="https://julian.gr/anime/animejs-v4-gui.gif">
 </p>
 
-A GUI interface to inspect and speed-up your animation workflow.
-
-## 🟠 API Modularization
+## 🟠 ES Module API
 
 Every anime.js feature is now available as an ES Module.
 This makes tree shaking more effective—you only have to include the parts of the library you actually use.
