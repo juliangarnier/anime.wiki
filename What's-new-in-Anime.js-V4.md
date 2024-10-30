@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This change log is outdated and many new features have been added since I wrote this.
+> But it still properly reflects the direction of v4 and the overall feel of the new API
+> I'm not sure if I'll find the time to update it before 4.0.0.
+
 Anime.js V4 is currently available for **[GitHub Sponsors only](https://github.com/sponsors/juliangarnier)**.
 
 <p align="center">
