@@ -1,5 +1,3 @@
-# V4 API breaking changes overview
-
 ## Animation
 
 The global `anime` object has been replaced by the `animate` import.
