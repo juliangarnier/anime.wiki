@@ -118,7 +118,7 @@ Timelines are now created using the `createTimeline` import.
 
 ### Parameters inheritance
 
-Timeline's children default parameters are now defined inside a `default` Object parameter.
+Timeline's children default parameters are now defined inside a `defaults` Object parameter.
 
 ```diff
 - const tl = anime.timeline({ easing: 'easeOutQuad', duration: 250 }),
