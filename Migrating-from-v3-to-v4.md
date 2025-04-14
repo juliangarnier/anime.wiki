@@ -187,13 +187,21 @@ The `changeBegin` and `changeComplete` have been removed from the API.
 
 ### `finished` Promise
 
-The `animation.finished.then` Promise has been replaced by `.then`;
+The `animation.finished.then` Promise has been replaced by `.then()` callback;
 
 ```diff
 - anime({ targets: target, ...options }).finished.then = () => {},
-+ animate(target, options).then = () => {},
++ animate(target, options).then(() => {}),
 ```
 
+You can also recreate v3's `animation.finished` behavior by using the Promise returned by `animation.then();`, like this:
+
+```diff
+- const finishedPromise = animation.finished;
++ const finishedPromise = animation.then();
+finishedPromise.then = () => console.log('A');
+finishedPromise.then = () => console.log('B');
+```
 
 ## SVG
 
