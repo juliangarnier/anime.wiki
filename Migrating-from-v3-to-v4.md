@@ -224,7 +224,7 @@ All SVG helpers are now available on the `svg` module
 -   targets: 'path',
 -   strokeDashoffset: [anime.setDashoffset, 0],
 - });
-+ animate(createMotionPath('path'), {
++ animate(createDrawable('path'), {
 +   draw: '0 1',
 + });
 ```
