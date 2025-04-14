@@ -326,7 +326,7 @@ renderer.setAnimationLoop(render);
 
 ### `anime.suspendWhenDocumentHidden`
 
-`anime.suspendWhenDocumentHidden` has been replaced with the `pauseOnDocumentHidden` parameter of the `engine` import;
+`anime.suspendWhenDocumentHidden` has been replaced with the `pauseOnDocumentHidden` parameter of the `engine` import.
 
 ```diff
 - anime.suspendWhenDocumentHidden = true;
