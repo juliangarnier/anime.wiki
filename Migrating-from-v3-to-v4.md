@@ -76,6 +76,17 @@ The `loop` parameter behavior has changed, it now defines the number of times th
 + loop: 1, // Now means "repeat the animation once", iterations: 2
 ```
 
+#### `round`
+
+The `round` parameter has been replaced by a more versatile `modifier` parameter, allowing different modifier functions.
+You can use the new `utils.round()` utility function to achieve similar behavior to the old `round` parameter.
+Note that `utils.round(decimalLength)` takes a decimal length parameter instead of a multiplier:
+
+```diff
+- round: 100,
++ modifier: utils.round(2),
+```
+
 ### Keyframes
 
 #### Property keyframes
